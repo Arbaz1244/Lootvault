@@ -1,0 +1,2 @@
+# Lootvault
+Verification bot
